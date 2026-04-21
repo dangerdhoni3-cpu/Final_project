@@ -64,4 +64,4 @@ def main():
             break
         else:
             print("Invalid choice. Try again.\n")
-
+main()
